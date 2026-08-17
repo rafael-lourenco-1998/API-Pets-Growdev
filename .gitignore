@@ -1,0 +1,4 @@
+node_modules
+.env
+
+# para não subir essas pastas no github.
